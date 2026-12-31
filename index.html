@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- NAME SLOT: Update your website title -->
+  <title>Flower Shop</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Link to your separate CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. HEADER / NAVBAR -->
+  <header>
+    <!-- NAME SLOT: Brand / Shop Name -->
+    <a href="#home" class="logo">Flower<span>.</span></a>
+
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#review">Review</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="icons">
+      <a href="#" aria-label="Favorites"><i class="fa-solid fa-heart"></i></a>
+      <a href="#" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="#" aria-label="Account"><i class="fa-solid fa-user"></i></a>
+    </div>
+  </header>
+
+  <!-- 2. HOME / HERO SECTION -->
+  <!-- Note: Add your background image inside style.css under .home -->
+  <section class="home" id="home">
+    <div class="content">
+      <h1>fresh flowers</h1>
+      <h2>natural &amp; beautiful flowers</h2>
+      <p>Hand-picked bouquets and seasonal arrangements delivered fresh to brighten any room or occasion.</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT SECTION -->
+  <section class="about" id="about">
+    <h2 class="heading"><span>About</span> Us</h2>
+    <div class="row">
+      <div class="video-box">
+        <!-- VIDEO SLOT: Put your video in the videos/ folder and update the filename below -->
+        <video src="Flower Video.mp4" loop autoplay muted ></video>
+      </div>
+      <div class="content">
+        <h3>Why Choose Us?</h3>
+        <p>We source stems directly from growers every morning so every bouquet stays vibrant longer.</p>
+        <p>Whether it is a birthday, anniversary, or simple desk arrangement, we wrap each order with care.</p>
+        <a href="#contact" class="btn">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ICONS / FEATURES STRIP -->
+  <section class="icons-container">
+    <div class="icon-box">
+      <i class="fa-solid fa-truck"></i>
+      <div>
+        <h4>Free Delivery</h4>
+        <span>on all orders</span>
+      </div>
+    </div>
+    <div class="icon-box">
+      <i class="fa-solid fa-sack-dollar"></i>
+      <div>
+        <h4>10 Days Returns</h4>
+        <span>moneyback guarantee</span>
+      </div>
+    </div>
+    <div class="icon-box">
+      <i class="fa-solid fa-gift"></i>
+      <div>
+        <h4>Offer &amp; Gifts</h4>
+        <span>on all orders</span>
+      </div>
+    </div>
+    <div class="icon-box">
+      <i class="fa-solid fa-shield-halved"></i>
+      <div>
+        <h4>Secure Payment</h4>
+        <span>protected by checkout</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PRODUCTS SECTION -->
+  <section id="products">
+    <h2 class="heading">Latest <span>Products</span></h2>
+    <div class="box-container">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <span class="discount">-10%</span>
+        <div class="img-box">
+          <!-- IMAGE SLOT: Product 1 -->
+          <img src="Flower pot.jpg" alt="Flower Pot">
+        </div>
+        <!-- NAME & PRICE SLOT -->
+        <h3>Flower Pot</h3>
+        <div class="price">$12.99 <span>$15.99</span></div>
+        <a href="#" class="btn">Add to cart</a>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <span class="discount">-15%</span>
+        <div class="img-box">
+          <!-- IMAGE SLOT: Product 2 -->
+          <img src="rose bouquet.jpg" alt="Rose Bouquet">
+        </div>
+        <h3>Rose Bouquet</h3>
+        <div class="price">$14.99 <span>$17.99</span></div>
+        <a href="#" class="btn">Add to cart</a>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <span class="discount">-5%</span>
+        <div class="img-box">
+          <!-- IMAGE SLOT: Product 3 -->
+          <img src="tulip basket.jpg" alt="Tulip Basket">
+        </div>
+        <h3>Tulip Basket</h3>
+        <div class="price">$18.99 <span>$19.99</span></div>
+        <a href="#" class="btn">Add to cart</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. CUSTOMER REVIEWS SECTION -->
+  <section id="review">
+    <h2 class="heading">Customer's <span>Review</span></h2>
+    <div class="box-container">
+
+      <!-- Review 1 -->
+      <div class="review-card">
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p>Arrived on time and smelled amazing. The packaging kept every petal intact.</p>
+        <div class="reviewer">
+          <div class="avatar">
+            <!-- IMAGE SLOT: Reviewer 1 -->
+            <img src="person1.jpg" alt="Customer 1">
+          </div>
+          <div>
+            <!-- NAME SLOT: Reviewer 1 -->
+            <h4>Juliette Ferrars</h4>
+            <span>Happy Customer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card">
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p>Great prices for the quality. Easily my go-to shop for last-minute gifts.</p>
+        <div class="reviewer">
+          <div class="avatar">
+            <!-- IMAGE SLOT: Reviewer 2 -->
+            <img src="person2.jpg" alt="Customer 2">
+          </div>
+          <div>
+            <!-- NAME SLOT: Reviewer 2 -->
+            <h4>Adam Kent</h4>
+            <span>Happy Customer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card">
+        <div class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p>The arrangement lasted nearly two weeks with just a quick water trim.</p>
+        <div class="reviewer">
+          <div class="avatar">
+            <!-- IMAGE SLOT: Reviewer 3 -->
+            <img src="person3.jpg" alt="Customer 3">
+          </div>
+          <div>
+            <!-- NAME SLOT: Reviewer 3 -->
+            <h4>Aaron Warner</h4>
+            <span>Happy Customer</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 7. CONTACT SECTION -->
+  <section class="contact" id="contact">
+    <h2 class="heading"><span>Contact</span> Us</h2>
+    <div class="row">
+      <form onsubmit="event.preventDefault(); alert('Message sent!');">
+        <input type="text" placeholder="name" class="box" required>
+        <input type="email" placeholder="email" class="box" required>
+        <input type="number" placeholder="number" class="box">
+        <textarea placeholder="message" class="box"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="image-side">
+        <!-- IMAGE SLOT: Contact illustration or photo -->
+        <img src="Flower qoute.jpg" alt="Contact Us">
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER SECTION -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#review">Review</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h3>Extra Links</h3>
+        <a href="#">My account</a>
+        <a href="#">My order</a>
+        <a href="#">My favorite</a>
+      </div>
+      <div class="footer-col">
+        <h3>Locations</h3>
+        <!-- UPDATE LOCATIONS HERE -->
+        <p>India</p>
+        <p>USA</p>
+        <p>Japan</p>
+        <p>France</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Info</h3>
+        <!-- CONTACT INFO SLOTS: Replace with your details -->
+        <p>+91-1234567890</p>
+        <email>florist@gmail.com</email>
+        <p>Town Square, Barcelona</p>
+      </div>
+    </div>
+
+    <!-- NAME SLOT: Replace with your name -->
+    <div class="credit">Created by <span>Barina Safdar</span> | all rights reserved &copy;</div>
+  </footer>
+
+</body>
+</html>
